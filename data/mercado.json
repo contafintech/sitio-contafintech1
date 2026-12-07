@@ -67,32 +67,32 @@
     {
       "codigo": "bitcoin",
       "nombre": "BTC",
-      "valor": 46384,
-      "variacion_pct": 6.250757564743369
+      "valor": 60734,
+      "variacion_pct": 4.503416542388545
     },
     {
       "codigo": "ethereum",
       "nombre": "ETH",
-      "valor": 1439.81,
-      "variacion_pct": 7.34007443644417
+      "valor": 1689.41,
+      "variacion_pct": 3.9689835208330124
     },
     {
       "codigo": "binancecoin",
       "nombre": "BNB",
-      "valor": 460.17,
-      "variacion_pct": 7.345005730031764
+      "valor": 563.06,
+      "variacion_pct": 3.16020229048501
     },
     {
       "codigo": "ripple",
       "nombre": "XRP",
-      "valor": 0.771915,
-      "variacion_pct": 4.426756880231965
+      "valor": 0.957149,
+      "variacion_pct": 3.3525463132672155
     },
     {
       "codigo": "solana",
       "nombre": "SOL",
-      "valor": 61.43,
-      "variacion_pct": 7.79712704499447
+      "valor": 73.6,
+      "variacion_pct": 4.428339725289831
     }
   ],
   "yen": {
