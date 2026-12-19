@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "fecha": "2026-12-19T03:00:00.000Z",
+    "codigo": "UF",
+    "valor": 41582.1,
+    "fuente": "mindicador.cl",
+    "obtenido_en": "2026-12-19T09:53:49.952Z",
+    "creado_en": "2026-12-19T09:53:50.305Z",
+    "creado_por": "",
+    "actualizado_en": "2026-12-19T09:53:50.305Z",
+    "actualizado_por": "",
+    "activo": true
+  },
+  {
+    "fecha": "2026-12-19T03:00:00.000Z",
+    "codigo": "UTM",
+    "valor": 72802,
+    "fuente": "mindicador.cl",
+    "obtenido_en": "2026-12-19T09:53:52.427Z",
+    "creado_en": "2026-12-19T09:53:52.548Z",
+    "creado_por": "",
+    "actualizado_en": "2026-12-19T09:53:52.548Z",
+    "actualizado_por": "",
+    "activo": true
+  },
+  {
+    "fecha": "2026-12-19T03:00:00.000Z",
+    "codigo": "DOLAR",
+    "valor": 1012.7,
+    "fuente": "mindicador.cl",
+    "obtenido_en": "2026-12-19T09:53:53.513Z",
+    "creado_en": "2026-12-19T09:53:53.631Z",
+    "creado_por": "",
+    "actualizado_en": "2026-12-19T09:53:53.631Z",
+    "actualizado_por": "",
+    "activo": true
+  },
+  {
+    "fecha": "2026-12-19T03:00:00.000Z",
+    "codigo": "EURO",
+    "valor": 1084.96,
+    "fuente": "mindicador.cl",
+    "obtenido_en": "2026-12-19T09:53:54.716Z",
+    "creado_en": "2026-12-19T09:53:54.821Z",
+    "creado_por": "",
+    "actualizado_en": "2026-12-19T09:53:54.821Z",
+    "actualizado_por": "",
+    "activo": true
+  },
+  {
+    "fecha": "2026-12-19T03:00:00.000Z",
+    "codigo": "IPC",
+    "valor": -0.2,
+    "fuente": "mindicador.cl",
+    "obtenido_en": "2026-12-19T09:53:55.406Z",
+    "creado_en": "2026-12-19T09:53:55.538Z",
+    "creado_por": "",
+    "actualizado_en": "2026-12-19T09:53:55.538Z",
+    "actualizado_por": "",
+    "activo": true
+  }
+]
